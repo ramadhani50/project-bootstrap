@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heavenly Bakery</title>
+    <!-- Bootstrap CSS ONLINE -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <!-- CSS sendiri -->
+    <link rel="stylesheet" href="sandal.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark main-color">
+    <div class="container-fluid">
+        <a class="navbar-brand me-auto" href="#">Heavenly Bakery</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Produk</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Promo</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">
+                        <i class="bi bi-cart"></i> Keranjang
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<!-- Banner -->
+<div class="container-fluid banner d-flex align-items-center">
+    <div class="container text-center">
+        <h1 class="text-light">Selamat Datang Di Toko Kami </h1>
+        <p class="text-light mb-4">what do you want to buy in my shop?</p>
+        <!-- Input Group -->
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="input-group input-group-lg">
+                    <select class="form-control" id="inputGroupSelect04">
+                        <option selected>dessert categories</option>
+                        <option value="1">cookies</option>
+                        <option value="2">tiramisu cake</option>
+                        <option value="3">fudgy brownies</option>
+                    </select>
+                    <button class="btn btn-outline-warning text-light" type="button">
+                        Search
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!--Promo-->
+<div class="container-fluid py-5">
+    <div class="container">
+        <h2 class="text-center mb-4">Promo Grand Opening</h2>
+        <h4>Enjoy sweet treats and special discounts just for you.</h4>
+        <div class="row justify-content-center">
+            <!-- Card 1 -->
+            <div class="col-md-3">
+                <div class="card">
+                    <img src="cookies2.jfif" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            10% off all cookies
+                        </h5>
+                        <p class="card-text">
+                            Cookies renyah dengan tekstur pas dan rasa manis yang seimbang. Dibuat dari bahan berkualitas
+                        </p>
+                        <a href="#" class="btn btn-primary">Buy</a>
+                    </div>
+                </div>
+            </div>
+            <!-- PROMO 2 -->
+            <div class="col-md-3">
+                <div class="card">
+                    <img src="tiramisu.jpg" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            20% off all tiramisu cake
+                        </h5>
+                        <p class="card-text">
+                            Tiramisu lembut dengan lapisan krim yang creamy dan rasa kopi yang khas perpaduan manis dan sedikit pahit.
+                        </p>
+                        <a href="#" class="btn btn-primary">Buy</a>
+                    </div>
+                </div>
+            </div>
+            <!-- PROMO 3 -->
+            <div class="col-md-3">
+                <div class="card">
+                    <img src="brownies.jpg" class="card-img-top" >
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            25% off all brownies
+                        </h5>
+                        <p class="card-text">
+                           Brownies cokelat dengan tekstur fudgy. Lumer di dalam, kaya rasa, dan sempurna untuk pecinta cokelat sejati.                        </p>
+                        <a href="#" class="btn btn-primary">Buy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--Section Pelayanan-->
+<div class="container-fluid py-5 pelayanan">
+    <div class="container">
+        <h2 class="text-center text-light mb-5">Kami Melayani Pembayaran</h2>
+
+        <div class="row justify-content-center text-center text-light">
+
+            <!-- Delivery -->
+            <div class="col-sm-6 col-lg-3 mb-4 pelayanan-content">
+                <div class="d-flex justify-content-center mb-3">
+                    <div class="icon-circle rounded-circle d-flex align-items-center justify-content-center border border-light border-2">
+                         <i class="bi bi-bicycle fs-3 text-light"></i>
+                    </div>
+                </div>
+                <h5 class="text-light">Delivery</h5>
+                <p class="text-light">Dessert manis favoritmu siap kami antar sampai depan rumah.</p>
+            </div>
+
+            <!-- Take Away -->
+            <div class="col-sm-6 col-lg-3 mb-4 pelayanan-content">
+                <div class="d-flex justify-content-center mb-3">
+                    <div class="icon-circle rounded-circle d-flex align-items-center justify-content-center border border-light border-2">
+                        <i class="bi bi-cart3"></i>
+                    </div>
+                </div>
+                <h5 class="text-light">Take Away</h5>
+                <p class="text-light">Pesan dulu, ambil cepat, dan langsung nikmati kelezatannya.</p>
+            </div>
+
+            <!-- Dine In -->
+            <div class="col-sm-6 col-lg-3 mb-4 pelayanan-content">
+                <div class="d-flex justify-content-center mb-3">
+                    <div class="icon-circle rounded-circle d-flex align-items-center justify-content-center border border-light border-2">
+                        <i class="bi bi-cup-straw fs-3 text-light"></i>
+                    </div>
+                </div>
+                <h5 class="text-light">Dine In</h5>
+                <p class="text-light">Rasakan pengalaman menikmati dessert fresh langsung di toko kami.</p>
+            </div>
+
+        </div>
+    </div>
+</div>
+<!-- Section Product -->
+
+<div class="container-fluid py-5 menu-favorit">
+    <div class="container">
+        <h2 class="text-center mb-5">Yang Paling Banyak Dibeli</h2>
+
+        <div class="row justify-content-center">
+
+            <!-- Card 1: French Fries -->
+            <div class="col-sm-6 col-lg-3 mb-4 menu-favorit-content">
+                <div class="card border-0 shadow-sm">
+                    <img src="cookis matcha.jpg" class="card-img-top" alt="French Fries" style="height: 210px; object-fit: cover;">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold" style="color: #FFC107;">Cookies Matcha</h5>
+                        <p class="card-text text-muted small">Cookies renyah dengan tekstur pas dan rasa manis yang seimbang. Dibuat dari bahan berkualitas.</p>
+                        <p class="fw-bold" style="color: #FFC107;">Rp 20.000</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2: Cappucino -->
+            <div class="col-sm-6 col-lg-3 mb-4 menu-favorit-content">
+                <div class="card border-0 shadow-sm">
+                    <img src="cookies redvelvet.jpg" class="card-img-top" alt="Cappucino" style="height: 210px; object-fit: cover;">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold" style="color: #FFC107;">Cookies Redvelvet</h5>
+                        <p class="card-text text-muted small">Cookies renyah dengan tekstur pas dan rasa manis yang seimbang. Dibuat dari bahan berkualitas.</p>
+                        <p class="fw-bold" style="color: #FFC107;">Rp 20.000</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3: Steak -->
+            <div class="col-sm-6 col-lg-3 mb-4 menu-favorit-content">
+                <div class="card border-0 shadow-sm">
+                    <img src="browniescoklat.jpg" class="card-img-top" alt="Steak" style="height: 210px; object-fit: cover;">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold" style="color: #FFC107;">Brownies Coklat</h5>
+                        <p class="card-text text-muted small">Brownies cokelat dengan tekstur fudgy. dan sempurna untuk pecinta cokelat sejati.</p>
+                        <p class="fw-bold" style="color: #FFC107;">Rp 85.000</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4: Tofu Rice -->
+            <div class="col-sm-6 col-lg-3 mb-4 menu-favorit-content">
+                <div class="card border-0 shadow-sm">
+                    <img src="tiramisu2.jpg" class="card-img-top" alt="Tofu Rice" style="height: 210px; object-fit: cover;">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold" style="color: #FFC107;">Tiramisu</h5>
+                        <p class="card-text text-muted small">Tiramisu lembut dengan lapisan krim yang creamy dan rasa kopi yang khas perpaduan manis.</p>
+                        <p class="fw-bold" style="color: #FFC107;">Rp 50.000</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Tombol -->
+        <div class="text-center mt-3">
+            <button class="btn btn-warning btn-lg text-light px-4">Lihat Lainnya</button>
+        </div>
+
+    </div>
+</div>
+
+<div class="container-fluid py-5 testimony">
+    <div class="container">
+        <h2 class="text-center text-light mb-2">Apa Kata Customer</h2>
+        <p class="text-center mb-5" style="color: rgba(255,255,255,0.6); font-size: 0.95rem;">Kepuasan pelanggan adalah prioritas kami</p>
+
+        <div class="row g-4">
+
+            <!-- Card 1 -->
+            <div class="col-sm-6 col-lg-4">
+                <div class="testimony-card">
+                    <div class="quote-icon">"</div>
+                    <h5>Cookies matcha perfect</h5>
+                    <div class="author">— Rani Putri</div>
+                    <div class="stars">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    </div>
+                    <p>Aku paling suka cookies matchanya  Wanginya enak banget, rasa matchanya kerasa tapi nggak pahit. Teksturnya juga crunchy di luar tapi lembut di dalam.</p>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-sm-6 col-lg-4">
+                <div class="testimony-card">
+                    <div class="quote-icon">"</div>
+                    <h5>Cookies redvelvet perfect</h5>
+                    <div class="author">— Dimas Ardiyansyah</div>
+                    <div class="stars">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                    </div>
+                    <p>Aku paling suka cookies matchanya  Wanginya enak banget, rasa matchanya kerasa tapi nggak pahit. Teksturnya juga crunchy di luar tapi lembut di dalam.</p>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-sm-6 col-lg-4">
+                <div class="testimony-card">
+                    <div class="quote-icon">"</div>
+                    <h5>Brownies coklat</h5>
+                    <div class="author">— Bu santi</div>
+                    <div class="stars">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i>
+                    </div>
+                    <p>Brownies coklatnya enak sekali, coklatnya terasa pekat dan tidak terlalu manis. Anak-anak saya suka sekali</p>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="col-sm-6 col-lg-4">
+                <div class="testimony-card">
+                    <div class="quote-icon">"</div>
+                    <h5>Tiramisu perfect</h5>
+                    <div class="author">— Rafael</div>
+                    <div class="stars">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    </div>
+                    <p>Honestly, tiramisu cookies mereka underrated banget! Aroma kopinya wangi, ada rasa creamy yang lembut, dan nggak bikin eneg.</p>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="col-sm-6 col-lg-4">
+                <div class="testimony-card">
+                    <div class="quote-icon">"</div>
+                    <h5>Review Semua</h5>
+                    <div class="author">— Nabila Azzara</div>
+                    <div class="stars">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                    </div>
+                    <p>Aku coba semua varian bareng temen-temen, tapi favoritku brownies coklat sama matcha!  Tokonya lucu, vibes-nya soft dan bersih.</p>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="col-sm-6 col-lg-4">
+                <div class="testimony-card">
+                    <div class="quote-icon">"</div>
+                    <h5>Coba coba</h5>
+                    <div class="author">— Pak Andi</div>
+                    <div class="stars">
+                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    </div>
+                    <p>Cookies tiramisu dan red velvet-nya premium banget rasanya. Cocok buat suguhan tamu atau acara keluarga.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container-fluid py-5">
+    <div class="container">
+
+        <h2 class="text-center mb-2">Reservasi</h2>
+        <p class="text-center text-muted mb-5">Jangan sampai kehabisan kue kesukaanmu. Reservasi sekarang !!!</p>
+
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+
+                <div class="mb-3">
+                    <label class="form-label">Nama</label>
+                    <input type="text" class="form-control">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">No. Kontak</label>
+                    <input type="text" class="form-control">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Nama Kue</label>
+                    <input type="number" class="form-control">
+                </div>
+
+                <div class="d-grid mt-4">
+                    <button class="btn btn-warning text-light">Reservasi</button>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- SECTION FOOTER -->
+<div class="container-fluid py-5 footer Subscribe">
+    <div class="container">
+
+       
+        <h5 class="text-center mb-3">Temui Kami</h5>
+
+        <div class="d-flex justify-content-center mb-5" style="gap: 70px">
+            <a href="https://facebook.com/username" target="_blank" class="social-icon">
+                <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://instagram.com/username" target="_blank" class="social-icon">
+                <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://twitter.com/username" target="_blank" class="social-icon">
+                <i class="bi bi-twitter-x"></i>
+            </a>
+            <a href="https://youtube.com/@username" target="_blank" class="social-icon">
+                <i class="bi bi-youtube"></i>
+            </a>
+        </div>
+
+        <!-- Subscribe -->
+        <h5 class="text-center mb-1">Subscribe</h5>
+        <p class="text-center text-muted mb-3">untuk informasi tentang promo</p>
+
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="input-group">
+                    <input type="email" class="form-control" placeholder="Ketikkan Email">
+                    <button class="btn btn-warning text-light">Subscribe</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+<footer class="text-light py-4">
+    <div class="container">
+
+        <div class="row text-center text-md-start">
+
+            <div class="col-md-4 mb-3 mb-md-0">
+                <h5 class="fw-bold">Toko Kami</h5>
+                <p class="text-light small">Tempat makan enak, nyaman, dan terjangkau untuk semua kalangan.</p>
+            </div>
+
+            <div class="col-md-4 mb-3 mb-md-0">
+                <h6 class="fw-bold mb-3 text-light">Navigasi</h6>
+                <ul class="list-unstyled text-light">
+                    <li><a href="#" class="text-light text-decoration-none">Home</a></li>
+                    <li><a href="#" class="text-light text-decoration-none">Produk</a></li>
+                    <li><a href="#" class="text-light text-decoration-none">Promo</a></li>
+                    <li><a href="#" class="text-light text-decoration-none">Reservasi</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-md-4">
+                <h6 class="fw-bold mb-3 text-light">Kontak</h6>
+                <ul class="list-unstyled text-muted small">
+                    <li class="mb-1"><i class="text-light bi bi-geo-alt-fill me-2">Jl.No. 124, Jakarta</i><br>
+                        <i class="text-light bi bi-telephone-fill me-2">+62 856 1907 2009</i><br>
+                         <i class="text-light bi bi-envelope-fill me-2">tokokami@gmail.com</i>
+                         </i>
+                         </li>
+                </ul>
+            </div>
+        </div>
+        <hr class="border-secondary mt-4 mb-3">
+        <p class="text-center text-light small mb-0 text-light">
+            &copy; 2026 Toko Kami. All Rights Reserved.
+        </p>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
